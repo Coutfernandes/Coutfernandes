@@ -55,11 +55,35 @@ developer = {
 <img src="https://skillicons.dev/icons?i=git,vscode,arduino" alt="Ferramentas" />
 
 ---
-## Projeto em Destaque
+## Projetos em Destaque
 
 ### Reage — Plataforma de Gestão de Eventos
 
 Sistema completo de gestão de eventos desenvolvido com **Python 3.12 + Django**, arquitetura modular focada em segurança, escalabilidade e manutenibilidade.
+
+### Jiu-Jitsu Flow — Plataforma de Gestão e Treino
+
+Plataforma de treino personalizado para academia de Jiu-Jitsu desenvolvida com **Django REST Framework + React**, com autenticação JWT, filas assíncronas (Celery/Redis), assinaturas via Mercado Pago e conformidade com a LGPD.
+
+### Guardião EPI — Monitoramento Inteligente de Segurança
+
+Sistema de visão computacional para detecção de EPIs em tempo real usando **YOLOv8 + Python (RTSP)**, **Django REST Framework** e **React**, implantado em produção com Docker, Nginx e PostgreSQL.
+
+### VoidGate — Camada de Segurança para IA
+
+Back-end open source desenvolvido em **Rust** focado na proteção de aplicações de IA contra *prompt injection*, sanitização de caracteres Unicode invisíveis e prevenção de vazamento de dados.
+
+### Casa das Letras — Plataforma de Leilões em Tempo Real
+
+Sistema de leilões online de livros raros construído com **React + TypeScript**, **Django REST Framework** e **Django Channels (WebSockets)**, com lances em tempo real, Redis e PostgreSQL.
+
+### Manaus Tour AI — Assistente Virtual com RAG
+
+Agente de inteligência artificial especializado em turismo e cultura de Manaus, desenvolvido com **Django REST Framework**, **LangChain**, **Google Gemini** e **FAISS**.
+
+### Previsão da Seca do Rio Negro — Ciência de Dados
+
+Modelo preditivo desenvolvido em **Python** para projeção da cota diária do Porto de Manaus a partir de séries históricas desde 1902.
 
 ---
 
