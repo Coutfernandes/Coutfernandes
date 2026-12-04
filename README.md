@@ -28,7 +28,7 @@ developer = {
     "formacao":    "Análise e Desenvolvimento de Sistemas",
     "localizacao": "Manaus, Amazonas — BR",
     "foco":        ["fullstack", "APIs REST", "Front-end", "Integração com IA"],
-    "stack":       ["Python", "Django", "Node.js", "PostgreSQL"],
+    "stack":       ["Python", "Django", "Node.js", "PostgreSQL, "React"],
     "estudando":   ["Clean Architecture", "Docker", "SQL"],
 }
 ```
