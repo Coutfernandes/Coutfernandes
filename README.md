@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1a2e&height=160&section=header&text=Matheus%20Coutinho&fontSize=40&fontColor=e6edf3&fontAlignY=45&desc=full-stack%20Developer&descAlignY=65&descColor=8b949e" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1a2e&height=160&section=header&text=Matheus%20Coutinho&fontSize=40&fontColor=e6edf3&fontAlignY=45&desc=Full%20Stack%20Developer&descAlignY=65&descColor=8b949e" />
 
 </div>
 
@@ -8,39 +8,30 @@
 
 ### Sobre
 
+Tecnólogo em **Análise e Desenvolvimento de Sistemas** (Centro Universitário FAMETRO, 2026), com trajetória sólida em desenvolvimento back-end, design de APIs e automações inteligentes.
 
-Graduando em Análise e Desenvolvimento de Sistemas com trajetória sólida em desenvolvimento back-end, design de APIs e automações inteligentes.
+Focado no ecossistema **Python/Django**, com experiência em construção de APIs REST, integração com gateways de pagamento, modelagem e gerenciamento de bancos de dados relacionais (**PostgreSQL/MySQL, SQL**) e arquiteturas escaláveis.
 
-Focado no ecossistema **Python/Django**, com experiência em construção de APIs REST, integração com gateways de pagamento, gerenciamento de bancos de dados relacionais e arquiteturas escaláveis.
-
-</div>
-
-<br/>
-
-
-</div>
+<br clear="right"/>
 
 ---
 
 ```python
 developer = {
     "nome":        "Matheus Coutinho",
-    "formacao":    "Análise e Desenvolvimento de Sistemas",
+    "formacao":    "Tecnólogo em Análise e Desenvolvimento de Sistemas (FAMETRO, 2026)",
     "localizacao": "Manaus, Amazonas — BR",
-    "foco":        ["fullstack", "APIs REST", "Front-end", "Integração com IA"],
-    "stack":       ["Python", "Django", "Node.js", "PostgreSQL","React"],
-    "estudando":   ["Clean Architecture", "Docker", "SQL"],
+    "foco":        ["Full Stack", "APIs REST", "Front-end", "Integração com IA"],
+    "stack":       ["Python", "Django", "Node.js", "React", "PostgreSQL", "SQL"],
+    "estudando":   ["Clean Architecture", "Docker", "TypeScript"],
 }
 ```
-
 
 ## 💻 Stack & Tecnologias
 
 **Back-End & Linguagens**
 
 <img src="https://skillicons.dev/icons?i=python,django,nodejs,ts,java,cpp" alt="Back-End" />
-
-
 
 **Front-End**
 
@@ -50,11 +41,14 @@ developer = {
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Banco de Dados" />
 
+Modelagem relacional, consultas SQL, migrations e ORMs (Django ORM).
+
 **Ferramentas & Outros**
 
-<img src="https://skillicons.dev/icons?i=git,vscode,arduino" alt="Ferramentas" />
+<img src="https://skillicons.dev/icons?i=git,vscode,docker,arduino" alt="Ferramentas" />
 
 ---
+
 ## Projetos em Destaque
 
 ### Reage — Plataforma de Gestão de Eventos
@@ -87,10 +81,20 @@ Modelo preditivo desenvolvido em **Python** para projeção da cota diária do P
 
 ---
 
-## Experiência
-**Diretório Digital** — Estágio Web Design *(out/2025 – fev/2026)*
-> WordPress, HTML5/CSS3/JS — sites para prefeituras, câmaras municipais e autarquias públicas
+## Formação & Certificações
 
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — Centro Universitário FAMETRO (2024–2026)
+- **Oracle Cloud Infrastructure Certified AI Foundations Associate** — Oracle (2026)
+- **Formação Programação em Python** (156h — algoritmos, interfaces gráficas e aplicações web) — Senac AM (2025)
+- **Frontend Web com ReactJS** (Introdução e Integração com Backend) — Samsung Ocean (2025)
+- Cursos Alura: Pensamento Computacional e Lógica de Programação · Git e GitHub · Fundamentos de IA · Gemini e Python com LangChain (2026)
+
+---
+
+## Experiência
+
+**Diretório Digital** — Estágio em Web Design *(out/2025 – fev/2026)*
+> WordPress, HTML5/CSS3/JS — sites para prefeituras, câmaras municipais e autarquias públicas
 
 <div>
 
