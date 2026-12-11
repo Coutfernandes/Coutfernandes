@@ -41,7 +41,7 @@ developer = {
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Banco de Dados" />
 
-Modelagem relacional, consultas SQL, migrations e ORMs (Django ORM).
+Modelagem relacional, consultas SQL, migrations e ORMs (Django ORM)
 
 **Ferramentas & Outros**
 
