@@ -43,7 +43,7 @@ developer = {
 
 Modelagem relacional, consultas SQL, migrations e ORMs (Django ORM)
 
-**Ferramentas & Outros**
+**Ferramentas & Projetos**
 
 <img src="https://skillicons.dev/icons?i=git,vscode,docker,arduino" alt="Ferramentas" />
 
